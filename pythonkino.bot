@@ -29,7 +29,7 @@ def echo_all(message):
         bot.reply_to(message, "Kino topilmadi.")
 
 app = Flask(name)
-​@app.route('/')
+@app.route('/')
 def home():
 return "Bot is running"
 ​def run_flask():
