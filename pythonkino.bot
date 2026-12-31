@@ -28,7 +28,7 @@ def echo_all(message):
     else:
         bot.reply_to(message, "Kino topilmadi.")
 
-app = Flask(name)
+app = Flask(__name__)
 @app.route('/')
 def home():
     return "Bot is running"
